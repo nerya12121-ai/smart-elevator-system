@@ -1,0 +1,1 @@
+ESP32 microcontroller code: allocation algorithm + WiFi/BLE communication with the simulator.
