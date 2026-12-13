@@ -20,3 +20,4 @@ minimizing total passenger time (from request until arrival at destination).
 
 ## Status
 - [x] Step 1 – Project setup
+- [x] Step 2 – Optimization problem definition
