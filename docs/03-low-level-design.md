@@ -91,6 +91,7 @@ classDiagram
 |---|---|
 | `int getId()`, `double getPosition()`, `Direction getDirection()` | position and movement |
 | `int getLoad()`, `int getCapacity()` | occupancy |
+| `int getPendingPickups()` | passengers assigned but not yet picked up |
 | `List<Integer> getStops()` | planned stops (pickups and drop-offs) |
 
 **Building** – the elevators of the building.
