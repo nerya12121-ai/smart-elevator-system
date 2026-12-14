@@ -22,3 +22,4 @@ minimizing total passenger time (from request until arrival at destination).
 - [x] Step 1 – Project setup
 - [x] Step 2 – Optimization problem definition
 - [x] Step 3 – High-level design
+- [x] Step 4 – Low-level design
