@@ -1,0 +1,43 @@
+{
+  "simulation": {
+    "name": "default",
+    "durationSec": 3600,
+    "timeStepSec": 0.5,
+    "randomSeed": 42
+  },
+  "building": {
+    "floors": 20,
+    "lobbyFloor": 0,
+    "elevators": 4
+  },
+  "elevator": {
+    "capacityPersons": 10,
+    "floorTravelTimeSec": 2.0,
+    "doorTimeSec": 4.0,
+    "boardingTimePerPersonSec": 1.0,
+    "initialFloors": [0, 0, 0, 0]
+  },
+  "traffic": {
+    "profile": "MORNING_PEAK",
+    "arrivalRatePerMin": 12,
+    "lobbyShare": 0.8
+  },
+  "algorithm": {
+    "name": "smart",
+    "alpha": 1.0,
+    "peakParking": false
+  },
+  "esp32": {
+    "host": "192.168.1.50",
+    "port": 5000,
+    "timeoutMs": 2000
+  },
+  "output": {
+    "requestsFile": "data/requests.csv",
+    "outputFile": "data/output.csv"
+  },
+  "gui": {
+    "enabled": true,
+    "speed": 10
+  }
+}
