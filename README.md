@@ -24,3 +24,4 @@ minimizing total passenger time (from request until arrival at destination).
 - [x] Step 3 – High-level design
 - [x] Step 4 – Low-level design
 - [x] Step 5 – Allocation algorithm design
+- [x] Step 6 – Simulation parameters (JSON)
