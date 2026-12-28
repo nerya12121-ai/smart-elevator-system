@@ -51,12 +51,18 @@ average and maximum waiting time, average travel time, number of stops.
    `t_door` plus `t_board` per passenger entering or exiting.
 5. **Direction rule:** an elevator keeps its direction while it still has stops
    ahead in that direction (standard elevator behavior).
+6. **Boarding direction:** a passenger boards only when the elevator moves in
+   the passenger's direction (or is idle).
 
 ## 7. Why it is hard – the "online" nature
 - Future requests are **unknown** when a decision is made.
 - A decision cannot be changed later.
 - Therefore an optimal solution cannot be guaranteed; we design a
   **heuristic** and compare it to simple baseline methods in the simulator.
+- Our heuristic: assign the new passenger to the elevator whose **marginal
+    increase** in total journey time (including the delay caused to passengers
+    already assigned to it) is the smallest. Details: `04-allocation-algorithm.md`.
+
 
 ## 8. Assumptions
 - Each request represents one passenger.
