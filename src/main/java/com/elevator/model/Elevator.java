@@ -179,6 +179,16 @@ public final class Elevator {
         return result;
     }
 
+    /** A read-only copy of the current state, for the allocation algorithm. */
+    public ElevatorState snapshot() {
+        List<Request> waitingRequests = new ArrayList<>();
+        for (Passenger p : waiting) {
+            waitingRequests.add(p.getRequest());
+        }
+        return new ElevatorState(id, position, direction, capacity, doorTimeLeft,
+                riderDestinations(), waitingRequests);
+    }
+
     @Override
     public String toString() {
         return "Elevator{id=" + id + ", pos=" + position + ", dir=" + direction

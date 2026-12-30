@@ -135,4 +135,18 @@ class ElevatorTest {
         assertTrue(all.stream().allMatch(p -> p.getState() == PassengerState.DONE));
         assertTrue(e.isIdle());
     }
+
+    @Test
+    void snapshotShowsTheCurrentState() {
+        Elevator e = new Elevator(0, config(8, 2));
+        e.assign(new Passenger(new Request(1, 0, 5, 8)));
+
+        ElevatorState s = e.snapshot();
+
+        assertEquals(0, s.id());
+        assertEquals(2.0, s.position());
+        assertEquals(0, s.load());
+        assertEquals(1, s.pendingPickups());
+        assertEquals(5, s.waitingRequests().get(0).getSrc());
+    }
 }
