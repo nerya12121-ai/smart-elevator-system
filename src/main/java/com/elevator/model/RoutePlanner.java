@@ -59,7 +59,7 @@ public final class RoutePlanner {
                                             List<Integer> riderDestinations, List<Request> waiting) {
         Integer best = null;
         for (int dst : riderDestinations) {
-            if (isAhead(floor, dst, dir) && dst != floor) {
+            if (isAhead(floor, dst, dir)) {
                 best = closer(floor, best, dst);
             }
         }

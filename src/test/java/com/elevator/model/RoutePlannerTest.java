@@ -65,4 +65,11 @@ class RoutePlannerTest {
         Plan p = RoutePlanner.plan(4, UP, List.of(9), List.of(waiting(4, 6)));
         assertEquals(new Plan(4, UP), p);
     }
+
+    @Test
+    void stopsWhenARiderArrivesAtTheCurrentFloor() {
+        // the car is on floor 3 and a rider wants to exit at 3
+        Plan p = RoutePlanner.plan(3, UP, List.of(3, 7), List.of());
+        assertEquals(new Plan(3, UP), p);
+    }
 }
